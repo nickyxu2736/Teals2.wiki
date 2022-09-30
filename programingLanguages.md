@@ -4,7 +4,7 @@ we've discussed:
 - css 
 -c/c+
 - java
-- python
+- [python](programingLanguages)
 - fortan 
 - cuda 
 - c#
